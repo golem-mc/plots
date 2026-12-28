@@ -1,6 +1,6 @@
 module github.com/golem-mc/plots
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/golem-mc/golem/launcher
 
